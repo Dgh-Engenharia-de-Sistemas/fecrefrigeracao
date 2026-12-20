@@ -1,0 +1,11 @@
+node_modules
+.npm-cache
+.docker-config
+dist
+.git
+.env
+.env.*
+!.env.example
+*.log
+npm-debug.log*
+coverage

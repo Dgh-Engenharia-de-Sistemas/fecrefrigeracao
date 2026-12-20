@@ -1,0 +1,21 @@
+INSERT INTO services (id, category, name, price) VALUES
+('lav-diagnostico','Máquina de lavar','Visita técnica e diagnóstico',90),
+('lav-limpeza','Máquina de lavar','Limpeza e higienização',180),
+('lav-bomba','Máquina de lavar','Reparo de bomba ou válvula',220),
+('lav-centrifuga','Máquina de lavar','Reparo de centrifugação',260),
+('lav-placa','Máquina de lavar','Avaliação de placa eletrônica',280),
+('gel-diagnostico','Geladeira e freezer','Visita técnica e diagnóstico',90),
+('gel-degelo','Geladeira e freezer','Desobstrução e sistema de degelo',190),
+('gel-termostato','Geladeira e freezer','Troca de sensor ou termostato',260),
+('gel-ventilador','Geladeira e freezer','Reparo de ventilação',280),
+('gel-refrigeracao','Geladeira e freezer','Avaliação do sistema de refrigeração',380),
+('ar-higienizacao','Ar-condicionado','Higienização de split até 12.000 BTU',190),
+('ar-manutencao','Ar-condicionado','Manutenção preventiva',280),
+('ar-instalacao','Ar-condicionado','Instalação de split até 12.000 BTU',650),
+('ar-reparo','Ar-condicionado','Avaliação de falha ou vazamento',220),
+('ar-carga','Ar-condicionado','Avaliação de carga de refrigerante',390),
+('fog-diagnostico','Fogão','Visita técnica e diagnóstico',90),
+('fog-reparo','Fogão','Manutenção e reparo de gás',230),
+('mic-limpeza','Micro-ondas','Limpeza e diagnóstico',140),
+('mic-reparo','Micro-ondas','Avaliação e reparo',220)
+ON CONFLICT (id) DO NOTHING;

@@ -1,0 +1,6 @@
+node_modules/
+.npm-cache/
+.docker-config/
+dist/
+.env
+*.log
