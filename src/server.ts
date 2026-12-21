@@ -29,6 +29,7 @@ app.get('/', (_req, res) => res.sendFile(join(workspaceRoot, 'index.html')));
 app.get('/admin', (_req, res) => res.redirect('/admin/'));
 app.get('/admin/', (_req, res) => res.sendFile(join(workspaceRoot, 'admin', 'index.html')));
 app.get('/mascote-fec.png', (_req, res) => res.sendFile(join(workspaceRoot, 'mascote-fec.png')));
+app.get('/mascote-flavinho.png', (_req, res) => res.sendFile(join(workspaceRoot, 'mascote-flavinho.png')));
 app.get('/modelo.jpeg', (_req, res) => res.sendFile(join(workspaceRoot, 'modelo.jpeg')));
 app.get('/img/:name', (req, res, next) => {
   const allowed = new Set(['modelo.jpeg', 'Designer (1).png']);
